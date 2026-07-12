@@ -12,5 +12,9 @@ name = "ex2_iox2"
 path = "src/main.rs"
 
 [[bin]]
+name = "ex2_thread"
+path = "src/thread.rs"
+
+[[bin]]
 name = "ex2_syscall"
 path = "src/syscall.rs"
